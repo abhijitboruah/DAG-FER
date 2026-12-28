@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pth
+*.onnx
+*.csv
+*.npy
+data/
+checkpoints/
+results/
+.DS_Store
